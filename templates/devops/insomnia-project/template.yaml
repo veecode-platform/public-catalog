@@ -69,7 +69,7 @@ spec:
         mockserverUrl:
           title: Mockserver URL
           type: string
-          description: 'Insert your mockerser host. ex.: https://mockserver.apr.vee.codes'
+          description: 'Insert your mockerser host. ex.: https://mockserver.example.com'
           default: ''
           
   steps:

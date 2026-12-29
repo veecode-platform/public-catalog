@@ -3,7 +3,7 @@
 **The GitOps project is a template for provisioning the EKS cluster on AWS.**
 
 ## How to use ?
-To use the template, the user must clone <a href="https://github.com/vertigobr/aws-eks">this repository.</a>
+To use the template, the user must clone the repository created from it: <code>&lt;your-org&gt;/&lt;your-repo&gt;</code>.
 
 ### Project structure
 

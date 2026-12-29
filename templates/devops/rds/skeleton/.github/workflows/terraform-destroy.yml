@@ -15,7 +15,7 @@ jobs:
 #          cli_config_credentials_token: ${{ secrets.TF_API_TOKEN }}
       - name: GET Root_DB
         run: |
-          MASTER=`curl  --header "X-Vault-Token: ${{'${{'}} secrets.VAULT_TOKEN ${{'}}'}}"  https://vault.apr.vee.codes/v1/root_db/data/secret?version=1 |jq -r .data.data.master` 
+          MASTER=`curl  --header "X-Vault-Token: ${{'${{'}} secrets.VAULT_TOKEN ${{'}}'}}"  ${{ values.vault_address | replace(r/\/$/, "") }}/v1/root_db/data/secret?version=1 |jq -r .data.data.master` 
           echo $MASTER
           echo "master=$MASTER" >> $GITHUB_ENV
       - name: Write default file

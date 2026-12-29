@@ -163,7 +163,7 @@ spec:
         mockserverUrl:
           title: Mockserver URL
           type: string
-          description: 'Insert your mockerser host. ex.: https://mockserver.apr.vee.codes'
+          description: 'Insert your mockerser host. ex.: https://mockserver.example.com'
           default: ''
 
     - title: Observability
@@ -196,7 +196,7 @@ spec:
                     observability_grafana:
                       title: Insert a Grafana URL
                       type: string
-                      default: 'https://grafana.apr.vee.codes'
+                      default: 'https://grafana.example.com'
 
     - title: Spec Configuration
       required:

@@ -164,7 +164,7 @@ spec:
                     observability_grafana_url:
                       title: Insert a Grafana URL
                       type: string
-                      default: 'https://grafana.apr.vee.codes'
+                      default: 'https://grafana.example.com'
       
     ### Location Configuration
     - title: Choose a location

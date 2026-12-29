@@ -4,7 +4,7 @@ O projeto GitOps é um template para provisionamento RDS na AWS.
 
 ## Como usar
 
-Para utilizar o template o usuário deve fazer o [clone deste repositório](https://github.com/vertigobr/aws_rds.git).
+Para utilizar o template o usuário deve fazer o [clone deste repositório](https://github.com/${{ values.repoUrl }}.git).
 
 Após ser realizado o clone do repositório é necessário a configuração de três variável de ambiente no repositório, sendo elas: `AWS_ACCESS_KEY`, `AWS_SECRET_KEY` e `AWS_REGION`. Essas variável são o Access Key ID, Secret Access Key e a Região da AWS. Para saber como criar as chaves acesse a [documentação oficial](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html#Using_CreateAccessKey).
 

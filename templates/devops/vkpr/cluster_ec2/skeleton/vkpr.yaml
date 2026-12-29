@@ -7,7 +7,7 @@ prometheus-stack:
         remoteWrite:
         - name: prometheus-central
           sendExemplars: true
-          url: http://prometheus.apr.vee.codes/api/v1/write
+          url: http://prometheus.example.com/api/v1/write
           writeRelabelConfigs:
           - regex: (.+)
             # replacement: Will be filled in the pipeline ex.: platform_xpto_$1 
