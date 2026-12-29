@@ -32,9 +32,9 @@ spec:
           title: Select vault endpoint
           type: string
           description: Specifies the RDS Instance Name
-          default: https://vault.apr.vee.codes/
+          default: https://vault.example.com/
           enum:
-            - https://vault.apr.vee.codes/
+            - https://vault.example.com/
         owner:
           title: Owner
           type: string

@@ -3,7 +3,7 @@
 **The GitOps project is a template for provisioning the RDS on AWS.**
 
 ## How to use ?
-To use the template, the user must clone <a href="https://github.com/vertigobr/aws_rds">this repository.</a>
+To use the template, the user must clone the repository created from it: <code>&lt;your-org&gt;/&lt;your-repo&gt;</code>.
 
 ### Project structure
 <img src="./imgs/image1.png"/>

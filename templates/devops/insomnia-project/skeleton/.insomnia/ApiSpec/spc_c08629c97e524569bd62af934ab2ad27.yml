@@ -10,10 +10,10 @@ contents: >
   info:
     description: "This is a sample API spec for Safira CLI demonstration.
       You can find out more about Safira CLI at 
-      [https://docs.apr.vee.codes/](https://docs.apr.vee.codes/)."
+      [https://docs.example.com/](https://docs.example.com/)."
     version: 1.0.0
     title: Safira CLI Sample API
-    termsOfService: https://apr.vee.codes/terms-of-service/
+    termsOfService: https://example.com/terms-of-service/
     contact:
       email: platform-sales@vee.codes
     license:

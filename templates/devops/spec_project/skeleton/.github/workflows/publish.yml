@@ -63,8 +63,8 @@ jobs:
           plugin: cors
           config:
             origins:
-            - https://devportal-homolog.apr.vee.codes
-            - https://devportal.apr.vee.codes
+            - https://devportal-staging.example.com
+            - https://devportal.example.com
             credentials: false
             max_age: 3600
             preflight_continue: false

@@ -39,7 +39,7 @@ spec:
         domain:
           title: Project Host
           type: string
-          description: Name of host project. ex rest.apr.vee.codes.
+          description: Name of host project. ex rest.example.com.
         owner:
           title: Owner
           type: string
